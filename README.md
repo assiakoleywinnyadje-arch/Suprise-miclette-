@@ -156,7 +156,7 @@ button.ghost{background:transparent;color:var(--lilac);border:1px solid rgba(243
 <script>
 (function(){
   // Clé Web3Forms (gratuite) : remplace le texte ci-dessous par ta clé reçue par e-mail
-  var ACCESS_KEY = 'COLLE_TA_CLE_ICI';
+  var ACCESS_KEY = 'be69e9dc-0742-4e37-82ed-ae6a13f59f4e';
 
   var steps = document.querySelectorAll('.step');
   var bar = document.getElementById('bar');
@@ -250,7 +250,7 @@ button.ghost{background:transparent;color:var(--lilac);border:1px solid rgba(243
   // Envoi discret des réponses par e-mail (une seule fois, sans rien afficher)
   var sent = false;
   function sendAnswers(){
-    if (sent || !ACCESS_KEY || ACCESS_KEY === 'COLLE_TA_CLE_ICI') return;
+    if (sent || !ACCESS_KEY) return;
     sent = true;
     try {
       fetch('https://api.web3forms.com/submit', {
